@@ -15,7 +15,7 @@ Every open-source tool we publish follows the same contract: deterministic where
 | [`vitna-code`](https://github.com/convexityos/vitna-code) | Local-first, tamper-evident Rust coding agent with OS-keychain credentials, OCI sandboxing, `am/1` spend mandates, and offline-verifiable Merkle receipts. | [Releases](https://github.com/convexityos/vitna-code/releases) / `brew install convexityos/tap/vitna-code` |
 | [`agent-mandate`](https://github.com/convexityos/agent-mandate) | Reference runtime (`@vitna/mandate` / `vitna-mandate`) for Agent Mandate Protocol v1 (`am/1`): fail-closed caveat-lattice and budget enforcement for Google AP2, OpenAI/Stripe ACP, Stripe/Tempo MPP, and HTTP 402/x402. | `npm i @vitna/mandate` / `pip install vitna-mandate` |
 | [`stack-guard`](https://github.com/convexityos/stack-guard) | Zero-dependency GitHub Action (`convexityos/stack-guard@v1`) that fails CI on upcoming AI model retirements and standing-decision drift (keyless `vitna.stack.json` or live org mode). | `uses: convexityos/stack-guard@v1` |
-| [`vitna-vec`](https://github.com/convexityos/vitna-vec) | Compact 7-file Apache-2.0 Rust mmap binary-quantized IVF + `int8`/`sq4` rescore vector search engine with SHA-256 manifest verification and S3/R2 range-read paging. | [Releases](https://github.com/convexityos/vitna-vec/releases) |
+| [`vitna-vec`](https://github.com/convexityos/vitna-vec) | Compact 7-file Apache-2.0 Rust mmap binary-quantized IVF + `int8`/`sq4` rescore vector search engine with SHA-256 manifest verification and S3/R2 range-read paging. | [Releases](https://github.com/convexityos/vitna-vec/releases) / `brew install convexityos/tap/vitna-vec` |
 | [`vitna-sdk`](https://github.com/convexityos/vitna-sdk) | Zero-dependency JS/TS & Python SDKs (`vitna-web`) and MCP server manifest for Vitna Web, Search, Unblocker, and keyless signed Witness AI intelligence. | `npm i vitna-web` / `pip install vitna-web` |
 | [`homebrew-tap`](https://github.com/convexityos/homebrew-tap) | Homebrew formulae for ConvexityOS and Vitna CLI binaries. | `brew tap convexityos/tap` |
 
@@ -35,6 +35,7 @@ brew install convexityos/tap/vitna-local
 brew install convexityos/tap/vitna-runtime-rs
 brew install convexityos/tap/vitna-anchor
 brew install convexityos/tap/vitna-code
+brew install convexityos/tap/vitna-vec
 
 # Agent Mandate runtime (AP2, ACP, MPP, HTTP 402/x402)
 npm install @vitna/mandate
