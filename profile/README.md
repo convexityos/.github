@@ -1,0 +1,45 @@
+# ConvexityOS
+
+Local-first AI infrastructure (**Vitna**) and point-in-time financial intelligence (**Convexity**).
+
+Every open-source tool we publish follows the same contract: deterministic where possible, fail-closed on untrusted inputs, offline-verifiable receipts, and zero silent phone-home.
+
+## Vitna: Open AI Infrastructure
+
+| Repository | What it does | Install / Release |
+|---|---|---|
+| [`vitna-anchor`](https://github.com/convexityos/vitna-anchor) | Pure C + CUDA MoE inference engine. Runs Qwen3-30B-A3B 1.6x-2.8x faster than `llama.cpp` on an 8GB RTX 3070 and serves Anthropic `/v1/messages` + OpenAI Responses API for Claude Code and Codex. | [Releases](https://github.com/convexityos/vitna-anchor/releases) / `brew install convexityos/tap/vitna-anchor` |
+| [`vitna-local`](https://github.com/convexityos/vitna-local) | Single-binary Apache-2.0 Rust web reader, concurrent crawler, site mapper, local Web API v1 server, and native stdio MCP server with PII redaction and prompt-injection stripping. | `brew install convexityos/tap/vitna-local` / `pip install vitna-local` |
+| [`vitna-code`](https://github.com/convexityos/vitna-code) | Local-first, tamper-evident Rust coding agent with OS-keychain credentials, OCI sandboxing, `am/1` spend mandates, and offline-verifiable Merkle receipts. | [Releases](https://github.com/convexityos/vitna-code/releases) / `brew install convexityos/tap/vitna-code` |
+| [`agent-mandate`](https://github.com/convexityos/agent-mandate) | Reference runtime (`@vitna/mandate` / `vitna-mandate`) for Agent Mandate Protocol v1 (`am/1`): fail-closed caveat-lattice and budget enforcement for Google AP2, OpenAI/Stripe ACP, Stripe/Tempo MPP, and HTTP 402/x402. | `npm i @vitna/mandate` / `pip install vitna-mandate` |
+| [`homebrew-tap`](https://github.com/convexityos/homebrew-tap) | Homebrew formulae for ConvexityOS and Vitna CLI binaries. | `brew tap convexityos/tap` |
+
+## Convexity: Financial Intelligence and Provenance
+
+| Repository | What it does | Release |
+|---|---|---|
+| [`convexity-api`](https://github.com/convexityos/convexity-api) | Public OpenAPI contract, MCP server manifest, zero-dependency Python and TypeScript SDKs, offline `optera.provenance.v1` receipt verifier (`verify-receipt`), and an 8-case financial agent freshness & provenance eval suite. | [Releases](https://github.com/convexityos/convexity-api/releases) |
+
+## Quick Install
+
+```bash
+# Homebrew tap (macOS and Linux)
+brew tap convexityos/tap
+brew install convexityos/tap/vitna-local
+brew install convexityos/tap/vitna-anchor
+brew install convexityos/tap/vitna-code
+
+# Agent Mandate runtime (AP2, ACP, MPP, HTTP 402/x402)
+npm install @vitna/mandate
+pip install vitna-mandate
+
+# Vitna Local Python wrapper
+pip install vitna-local
+```
+
+## Links
+
+- Convexity: [convexityos.com](https://convexityos.com) ([Docs](https://convexityos.com/developers) / [MCP](https://convexityos.com/mcp))
+- Vitna: [vitna.ai](https://vitna.ai) ([Docs](https://vitna.ai/docs) / [Anchor](https://vitna.ai/anchor) / [Local](https://vitna.ai/local))
+- X: [@convexityos](https://x.com/convexityos)
+- Contact: hello@convexityos.com
