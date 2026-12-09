@@ -9,9 +9,11 @@ Every open-source tool we publish follows the same contract: deterministic where
 | Repository | What it does | Install / Release |
 |---|---|---|
 | [`vitna-anchor`](https://github.com/convexityos/vitna-anchor) | Pure C + CUDA MoE inference engine. Runs Qwen3-30B-A3B 1.6x-2.8x faster than `llama.cpp` on an 8GB RTX 3070 and serves Anthropic `/v1/messages` + OpenAI Responses API for Claude Code and Codex. | [Releases](https://github.com/convexityos/vitna-anchor/releases) / `brew install convexityos/tap/vitna-anchor` |
+| [`vitna-runtime-rs`](https://github.com/convexityos/vitna-runtime-rs) | Single-binary (~8 MB) Apache-2.0 Rust LLM gateway data plane: offline Ed25519 signed policy verification, prompt-cache-sticky auto-routing, OpenAI/Anthropic proxy, virtual keys, egress guardrails, Prometheus & OTLP, and zero calls to `vitna.ai`. | [Releases](https://github.com/convexityos/vitna-runtime-rs/releases) |
 | [`vitna-local`](https://github.com/convexityos/vitna-local) | Single-binary Apache-2.0 Rust web reader, concurrent crawler, site mapper, local Web API v1 server, and native stdio MCP server with PII redaction and prompt-injection stripping. | `brew install convexityos/tap/vitna-local` / `pip install vitna-local` |
 | [`vitna-code`](https://github.com/convexityos/vitna-code) | Local-first, tamper-evident Rust coding agent with OS-keychain credentials, OCI sandboxing, `am/1` spend mandates, and offline-verifiable Merkle receipts. | [Releases](https://github.com/convexityos/vitna-code/releases) / `brew install convexityos/tap/vitna-code` |
 | [`agent-mandate`](https://github.com/convexityos/agent-mandate) | Reference runtime (`@vitna/mandate` / `vitna-mandate`) for Agent Mandate Protocol v1 (`am/1`): fail-closed caveat-lattice and budget enforcement for Google AP2, OpenAI/Stripe ACP, Stripe/Tempo MPP, and HTTP 402/x402. | `npm i @vitna/mandate` / `pip install vitna-mandate` |
+| [`vitna-sdk`](https://github.com/convexityos/vitna-sdk) | Zero-dependency JS/TS & Python SDKs (`vitna-web`) and MCP server manifest for Vitna Web, Search, Unblocker, and keyless signed Witness AI intelligence. | `npm i vitna-web` / `pip install vitna-web` |
 | [`homebrew-tap`](https://github.com/convexityos/homebrew-tap) | Homebrew formulae for ConvexityOS and Vitna CLI binaries. | `brew tap convexityos/tap` |
 
 ## Convexity: Financial Intelligence and Provenance
@@ -33,8 +35,9 @@ brew install convexityos/tap/vitna-code
 npm install @vitna/mandate
 pip install vitna-mandate
 
-# Vitna Local Python wrapper
-pip install vitna-local
+# Vitna SDKs & local wrapper
+npm install vitna-web
+pip install vitna-web vitna-local
 ```
 
 ## Links
